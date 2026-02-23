@@ -1,0 +1,22 @@
+{
+    "books": [
+        {
+            "book_id": "B001",
+            "title": "Python Basics",
+            "author": "John Smith",
+            "available": true
+        },
+        {
+            "book_id": "B002",
+            "title": "Data Science",
+            "author": "Alice Brown",
+            "available": false
+        },
+        {
+            "book_id": "B003",
+            "title": "Machine Learning",
+            "author": "Andrew Ng",
+            "available": true
+        }
+    ]
+}
